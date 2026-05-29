@@ -86,8 +86,6 @@
       position:relative;
     }
 
-    /* NAVBAR */
-
     nav{
 
       position:fixed;
@@ -179,8 +177,6 @@
       cursor:pointer;
       color:white;
     }
-
-    /* HERO */
 
     .hero{
 
@@ -348,8 +344,6 @@
     .icon5{top:50px;left:-30px;}
     .icon6{top:65px;right:-20px;}
 
-    /* GLASS */
-
     .glass{
 
       background:var(--glass);
@@ -362,8 +356,6 @@
 
       box-shadow:0 10px 40px rgba(0,0,0,.35);
     }
-
-    /* SECTION TITLE */
 
     .section-title{
       text-align:center;
@@ -378,8 +370,6 @@
     .section-title p{
       color:var(--text2);
     }
-
-    /* ABOUT */
 
     .about-container{
 
@@ -431,8 +421,6 @@
       color:#72EFDD;
     }
 
-    /* SKILLS */
-
     .skills-grid{
 
       display:grid;
@@ -481,8 +469,6 @@
       border-radius:30px;
     }
 
-    /* SERVICES */
-
     .services-grid{
       display:grid;
       grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
@@ -509,8 +495,6 @@
       color:var(--text2);
       line-height:1.8;
     }
-
-    /* PROJECTS */
 
     .projects-grid{
       display:grid;
@@ -560,8 +544,6 @@
       background:rgba(255,255,255,.05);
       font-size:.85rem;
     }
-
-    /* CONTACT */
 
     .contact-container{
 
@@ -631,8 +613,6 @@
       color:#b8c1ec9c;
     }
 
-    /* FOOTER */
-
     footer{
 
       padding:25px 8%;
@@ -693,8 +673,6 @@
       font-size:.95rem;
     }
 
-    /* CURSOR GLOW */
-
     .cursor-glow{
       position:fixed;
       width:300px;
@@ -705,8 +683,6 @@
       transform:translate(-50%,-50%);
       z-index:9999;
     }
-
-    /* ANIMATION */
 
     @keyframes float{
 
@@ -723,8 +699,6 @@
       }
 
     }
-
-    /* RESPONSIVE */
 
     @media(max-width:1000px){
 
@@ -743,18 +717,6 @@
         justify-content:center;
       }
 
-      .hero-image{
-        margin-top:20px;
-      }
-
-      .contact-info{
-        order:2;
-      }
-
-      form{
-        order:1;
-      }
-
     }
 
     @media(max-width:768px){
@@ -766,10 +728,6 @@
       nav{
         padding:0 6%;
         height:80px;
-      }
-
-      .logo{
-        font-size:1.5rem;
       }
 
       .nav-links{
@@ -810,105 +768,6 @@
 
       .hero-text h1{
         font-size:2.4rem;
-        line-height:1.4;
-      }
-
-      .hero-text p{
-        font-size:1rem;
-      }
-
-      .btns{
-        justify-content:center;
-      }
-
-      .portrait{
-        width:100%;
-        max-width:320px;
-      }
-
-      .blob{
-        width:250px;
-        height:250px;
-      }
-
-      .tech-icons span{
-        width:50px;
-        height:50px;
-      }
-
-      .tech-icons i{
-        font-size:1.2rem;
-      }
-
-      .icon1{bottom:160px;left:0;}
-      .icon2{top:160px;right:0;}
-      .icon3{bottom:70px;left:5%;}
-      .icon4{bottom:70px;right:5%;}
-      .icon5{top:20px;left:-10px;}
-      .icon6{top:20px;right:-10px;}
-
-      .section-title h2{
-        font-size:2.2rem;
-      }
-
-      .about-text{
-        padding:30px 20px;
-      }
-
-      .stats{
-        grid-template-columns:1fr;
-      }
-
-      .projects-grid{
-        grid-template-columns:1fr;
-      }
-
-      .skills-grid{
-        grid-template-columns:1fr;
-      }
-
-      .services-grid{
-        grid-template-columns:1fr;
-      }
-
-      form{
-        padding:25px;
-      }
-
-      .footer-content{
-        flex-direction:column;
-        text-align:center;
-      }
-
-    }
-
-    @media(max-width:480px){
-
-      .hero-text h1{
-        font-size:2rem;
-      }
-
-      .section-title h2{
-        font-size:1.9rem;
-      }
-
-      .btn{
-        width:100%;
-        text-align:center;
-      }
-
-      .portrait{
-        max-width:280px;
-      }
-
-      .tech-icons span{
-        width:45px;
-        height:45px;
-      }
-
-      .info-card{
-        flex-direction:column;
-        text-align:center;
       }
 
     }
@@ -918,8 +777,6 @@
 </head>
 
 <body>
-
-  <!-- NAVBAR -->
 
   <nav id="navbar">
 
@@ -940,8 +797,6 @@
     </div>
 
   </nav>
-
-  <!-- HERO -->
 
   <section class="hero" id="home">
 
@@ -991,8 +846,6 @@
     </div>
 
   </section>
-
-  <!-- ABOUT -->
 
   <section id="about">
 
@@ -1055,142 +908,56 @@
 
   </section>
 
-  <!-- SKILLS -->
-
   <section id="skills">
 
     <div class="section-title">
 
       <h2>Skills</h2>
 
-      <p>
-        Premium technology stack & creative engineering.
-      </p>
-
     </div>
 
     <div class="skills-grid">
 
       <div class="skill-card glass">
-
         <i class="fa-solid fa-palette"></i>
-
         <h3>UI/UX Design</h3>
-
         <div class="progress">
           <span style="width:95%"></span>
         </div>
-
       </div>
 
       <div class="skill-card glass">
-
         <i class="fa-brands fa-react"></i>
-
         <h3>Frontend</h3>
-
         <div class="progress">
           <span style="width:92%"></span>
         </div>
-
       </div>
 
       <div class="skill-card glass">
-
         <i class="fa-solid fa-server"></i>
-
         <h3>Backend</h3>
-
         <div class="progress">
           <span style="width:85%"></span>
         </div>
-
       </div>
 
       <div class="skill-card glass">
-
-        <i class="fa-brands fa-js"></i>
-
-        <h3>JavaScript</h3>
-
-        <div class="progress">
-          <span style="width:94%"></span>
-        </div>
-
-      </div>
-
-      <div class="skill-card glass">
-
         <i class="fa-solid fa-microchip"></i>
-
         <h3>Arduino</h3>
-
         <div class="progress">
           <span style="width:88%"></span>
         </div>
-
-      </div>
-
-      <div class="skill-card glass">
-
-        <i class="fa-brands fa-figma"></i>
-
-        <h3>Figma</h3>
-
-        <div class="progress">
-          <span style="width:90%"></span>
-        </div>
-
       </div>
 
     </div>
 
   </section>
-
-  <!-- SERVICES -->
-
-  <section>
-
-    <div class="section-title">
-      <h2>Services</h2>
-    </div>
-
-    <div class="services-grid">
-
-      <div class="service-card glass">
-        <i class="fa-solid fa-bezier-curve"></i>
-        <h3>UI/UX Design</h3>
-        <p>Modern luxurious interfaces with smooth user experiences.</p>
-      </div>
-
-      <div class="service-card glass">
-        <i class="fa-brands fa-react"></i>
-        <h3>Frontend Development</h3>
-        <p>High performance interactive frontend applications.</p>
-      </div>
-
-      <div class="service-card glass">
-        <i class="fa-solid fa-database"></i>
-        <h3>Backend Development</h3>
-        <p>Scalable backend systems and APIs with secure architecture.</p>
-      </div>
-
-      <div class="service-card glass">
-        <i class="fa-solid fa-microchip"></i>
-        <h3>Arduino Projects</h3>
-        <p>Creative embedded systems & smart electronics solutions.</p>
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- PROJECTS -->
 
   <section id="projects">
 
     <div class="section-title">
-      <h2>Featured Projects</h2>
+      <h2>Projects</h2>
     </div>
 
     <div class="projects-grid">
@@ -1211,11 +978,8 @@
 
           <div class="tags">
             <span class="tag">Figma</span>
-            <span class="tag">UI/UX</span>
             <span class="tag">React</span>
           </div>
-
-          <a href="#" class="btn primary">View Project</a>
 
         </div>
 
@@ -1238,36 +1002,7 @@
           <div class="tags">
             <span class="tag">Arduino</span>
             <span class="tag">IoT</span>
-            <span class="tag">Sensors</span>
           </div>
-
-          <a href="#" class="btn primary">View Project</a>
-
-        </div>
-
-      </div>
-
-      <div class="project-card glass">
-
-        <div class="project-image">
-          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop">
-        </div>
-
-        <div class="project-content">
-
-          <h3>Full Stack Dashboard</h3>
-
-          <p>
-            Professional analytics dashboard with elegant user experience.
-          </p>
-
-          <div class="tags">
-            <span class="tag">NodeJS</span>
-            <span class="tag">React</span>
-            <span class="tag">API</span>
-          </div>
-
-          <a href="#" class="btn primary">View Project</a>
 
         </div>
 
@@ -1277,14 +1012,10 @@
 
   </section>
 
-  <!-- CONTACT -->
-
   <section id="contact">
 
     <div class="section-title">
-
       <h2>Contact Me</h2>
-
     </div>
 
     <div class="contact-container">
@@ -1307,4 +1038,151 @@
 
         </div>
 
-        <div class="info
+        <div class="info-card glass">
+
+          <i class="fa-solid fa-phone"></i>
+
+          <div>
+
+            <h4>Phone</h4>
+
+            <p>
+              +20 1553237767
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="info-card glass">
+
+          <i class="fa-solid fa-location-dot"></i>
+
+          <div>
+
+            <h4>Location</h4>
+
+            <p>
+              Giza, Egypt
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <form class="glass" id="contactForm">
+
+        <div class="input-group">
+          <input type="text" id="name" placeholder="Your Name" required>
+        </div>
+
+        <div class="input-group">
+          <input type="email" id="email" placeholder="Your Email" required>
+        </div>
+
+        <div class="input-group">
+          <input type="text" id="subject" placeholder="Subject">
+        </div>
+
+        <div class="input-group">
+          <textarea id="message" placeholder="Write Your Message..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn primary">
+          Send Message
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <footer>
+
+    <div class="footer-content">
+
+      <div class="logo">
+        Eng.AdhamSayed
+      </div>
+
+      <p>
+        © 2026 Eng.AdhamSayed — All Rights Reserved.
+      </p>
+
+      <div class="socials">
+
+        <a href="#">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <script>
+
+    const navbar = document.getElementById("navbar");
+
+    window.addEventListener("scroll", () => {
+
+      navbar.classList.toggle(
+        "scrolled",
+        window.scrollY > 50
+      );
+
+    });
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.onclick = () => {
+      navLinks.classList.toggle("active");
+    };
+
+    const glow = document.getElementById("cursorGlow");
+
+    document.addEventListener("mousemove", (e) => {
+
+      glow.style.left = e.clientX + "px";
+      glow.style.top = e.clientY + "px";
+
+    });
+
+    emailjs.init("VPZc3UDDeesV7eYnO");
+
+    const contactForm = document.getElementById("contactForm");
+
+    contactForm.addEventListener("submit", function(e){
+
+      e.preventDefault();
+
+      alert("Message Sent Successfully 🚀");
+
+      contactForm.reset();
+
+    });
+
+  </script>
+
+</body>
+
+</html>
