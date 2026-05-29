@@ -114,7 +114,8 @@
     }
 
     nav.scrolled{
-      background:rgba(8,17,32,.7);
+      background:rgba(8,17,32,.75);
+      box-shadow:0 10px 40px rgba(0,0,0,.35);
     }
 
     .logo{
@@ -176,6 +177,7 @@
       display:none;
       font-size:1.5rem;
       cursor:pointer;
+      color:white;
     }
 
     /* HERO */
@@ -234,6 +236,8 @@
       backdrop-filter:blur(20px);
 
       transition:.4s;
+
+      cursor:pointer;
     }
 
     .btn:hover{
@@ -390,6 +394,7 @@
     .about-image img{
       width:100%;
       border-radius:30px;
+      display:block;
     }
 
     .about-text{
@@ -476,6 +481,86 @@
       border-radius:30px;
     }
 
+    /* SERVICES */
+
+    .services-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:30px;
+    }
+
+    .service-card{
+      padding:40px;
+      transition:.4s;
+    }
+
+    .service-card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 40px rgba(114,239,221,.2);
+    }
+
+    .service-card i{
+      font-size:3rem;
+      margin-bottom:25px;
+      color:#72EFDD;
+    }
+
+    .service-card p{
+      color:var(--text2);
+      line-height:1.8;
+    }
+
+    /* PROJECTS */
+
+    .projects-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:35px;
+    }
+
+    .project-card{
+      overflow:hidden;
+      transition:.5s;
+    }
+
+    .project-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .project-image{
+      overflow:hidden;
+      height:220px;
+    }
+
+    .project-image img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:.5s;
+    }
+
+    .project-card:hover img{
+      transform:scale(1.1);
+    }
+
+    .project-content{
+      padding:30px;
+    }
+
+    .tags{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin:20px 0;
+    }
+
+    .tag{
+      padding:8px 15px;
+      border-radius:30px;
+      background:rgba(255,255,255,.05);
+      font-size:.85rem;
+    }
+
     /* CONTACT */
 
     .contact-container{
@@ -541,6 +626,11 @@
       resize:none;
     }
 
+    input::placeholder,
+    textarea::placeholder{
+      color:#b8c1ec9c;
+    }
+
     /* FOOTER */
 
     footer{
@@ -603,6 +693,19 @@
       font-size:.95rem;
     }
 
+    /* CURSOR GLOW */
+
+    .cursor-glow{
+      position:fixed;
+      width:300px;
+      height:300px;
+      border-radius:50%;
+      background:radial-gradient(circle,#72efdd33,transparent 70%);
+      pointer-events:none;
+      transform:translate(-50%,-50%);
+      z-index:9999;
+    }
+
     /* ANIMATION */
 
     @keyframes float{
@@ -640,27 +743,48 @@
         justify-content:center;
       }
 
+      .hero-image{
+        margin-top:20px;
+      }
+
+      .contact-info{
+        order:2;
+      }
+
+      form{
+        order:1;
+      }
+
     }
 
     @media(max-width:768px){
 
+      section{
+        padding:100px 6%;
+      }
+
       nav{
-        padding:0 5%;
+        padding:0 6%;
+        height:80px;
+      }
+
+      .logo{
+        font-size:1.5rem;
       }
 
       .nav-links{
 
         position:fixed;
 
-        top:90px;
+        top:80px;
         right:-100%;
 
         width:260px;
         height:100vh;
 
-        background:rgba(8,17,32,.92);
+        background:rgba(8,17,32,.95);
 
-        backdrop-filter:blur(20px);
+        backdrop-filter:blur(25px);
 
         flex-direction:column;
 
@@ -680,12 +804,12 @@
       .hero{
         grid-template-columns:1fr;
         text-align:center;
-        gap:100px;
-        padding-top:140px;
+        gap:90px;
+        padding-top:130px;
       }
 
       .hero-text h1{
-        font-size:2.3rem;
+        font-size:2.4rem;
         line-height:1.4;
       }
 
@@ -702,16 +826,87 @@
         max-width:320px;
       }
 
+      .blob{
+        width:250px;
+        height:250px;
+      }
+
       .tech-icons span{
         width:50px;
         height:50px;
       }
 
+      .tech-icons i{
+        font-size:1.2rem;
+      }
+
+      .icon1{bottom:160px;left:0;}
+      .icon2{top:160px;right:0;}
+      .icon3{bottom:70px;left:5%;}
+      .icon4{bottom:70px;right:5%;}
+      .icon5{top:20px;left:-10px;}
+      .icon6{top:20px;right:-10px;}
+
       .section-title h2{
         font-size:2.2rem;
       }
 
+      .about-text{
+        padding:30px 20px;
+      }
+
+      .stats{
+        grid-template-columns:1fr;
+      }
+
+      .projects-grid{
+        grid-template-columns:1fr;
+      }
+
+      .skills-grid{
+        grid-template-columns:1fr;
+      }
+
+      .services-grid{
+        grid-template-columns:1fr;
+      }
+
+      form{
+        padding:25px;
+      }
+
       .footer-content{
+        flex-direction:column;
+        text-align:center;
+      }
+
+    }
+
+    @media(max-width:480px){
+
+      .hero-text h1{
+        font-size:2rem;
+      }
+
+      .section-title h2{
+        font-size:1.9rem;
+      }
+
+      .btn{
+        width:100%;
+        text-align:center;
+      }
+
+      .portrait{
+        max-width:280px;
+      }
+
+      .tech-icons span{
+        width:45px;
+        height:45px;
+      }
+
+      .info-card{
         flex-direction:column;
         text-align:center;
       }
@@ -735,6 +930,7 @@
       <a href="#home" class="active">Home</a>
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
 
     </div>
@@ -761,7 +957,11 @@
 
       <div class="btns">
 
-        <a href="#contact" class="btn primary">
+        <a href="#projects" class="btn primary">
+          View Projects
+        </a>
+
+        <a href="#contact" class="btn">
           Contact Me
         </a>
 
@@ -825,6 +1025,30 @@
           “Design is intelligence made visible.”
         </div>
 
+        <div class="stats">
+
+          <div class="stat-card glass">
+            <h3>20+</h3>
+            <p>Projects</p>
+          </div>
+
+          <div class="stat-card glass">
+            <h3>UI/UX</h3>
+            <p>Specialist</p>
+          </div>
+
+          <div class="stat-card glass">
+            <h3>Full Stack</h3>
+            <p>Developer</p>
+          </div>
+
+          <div class="stat-card glass">
+            <h3>Arduino</h3>
+            <p>Enthusiast</p>
+          </div>
+
+        </div>
+
       </div>
 
     </div>
@@ -883,6 +1107,172 @@
 
       </div>
 
+      <div class="skill-card glass">
+
+        <i class="fa-brands fa-js"></i>
+
+        <h3>JavaScript</h3>
+
+        <div class="progress">
+          <span style="width:94%"></span>
+        </div>
+
+      </div>
+
+      <div class="skill-card glass">
+
+        <i class="fa-solid fa-microchip"></i>
+
+        <h3>Arduino</h3>
+
+        <div class="progress">
+          <span style="width:88%"></span>
+        </div>
+
+      </div>
+
+      <div class="skill-card glass">
+
+        <i class="fa-brands fa-figma"></i>
+
+        <h3>Figma</h3>
+
+        <div class="progress">
+          <span style="width:90%"></span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+
+  <section>
+
+    <div class="section-title">
+      <h2>Services</h2>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card glass">
+        <i class="fa-solid fa-bezier-curve"></i>
+        <h3>UI/UX Design</h3>
+        <p>Modern luxurious interfaces with smooth user experiences.</p>
+      </div>
+
+      <div class="service-card glass">
+        <i class="fa-brands fa-react"></i>
+        <h3>Frontend Development</h3>
+        <p>High performance interactive frontend applications.</p>
+      </div>
+
+      <div class="service-card glass">
+        <i class="fa-solid fa-database"></i>
+        <h3>Backend Development</h3>
+        <p>Scalable backend systems and APIs with secure architecture.</p>
+      </div>
+
+      <div class="service-card glass">
+        <i class="fa-solid fa-microchip"></i>
+        <h3>Arduino Projects</h3>
+        <p>Creative embedded systems & smart electronics solutions.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PROJECTS -->
+
+  <section id="projects">
+
+    <div class="section-title">
+      <h2>Featured Projects</h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <div class="project-card glass">
+
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1200&auto=format&fit=crop">
+        </div>
+
+        <div class="project-content">
+
+          <h3>Educational Platform UI</h3>
+
+          <p>
+            Elegant modern educational platform interface with cinematic UI.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Figma</span>
+            <span class="tag">UI/UX</span>
+            <span class="tag">React</span>
+          </div>
+
+          <a href="#" class="btn primary">View Project</a>
+
+        </div>
+
+      </div>
+
+      <div class="project-card glass">
+
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop">
+        </div>
+
+        <div class="project-content">
+
+          <h3>Smart Arduino System</h3>
+
+          <p>
+            Advanced automation system powered by Arduino technologies.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Arduino</span>
+            <span class="tag">IoT</span>
+            <span class="tag">Sensors</span>
+          </div>
+
+          <a href="#" class="btn primary">View Project</a>
+
+        </div>
+
+      </div>
+
+      <div class="project-card glass">
+
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop">
+        </div>
+
+        <div class="project-content">
+
+          <h3>Full Stack Dashboard</h3>
+
+          <p>
+            Professional analytics dashboard with elegant user experience.
+          </p>
+
+          <div class="tags">
+            <span class="tag">NodeJS</span>
+            <span class="tag">React</span>
+            <span class="tag">API</span>
+          </div>
+
+          <a href="#" class="btn primary">View Project</a>
+
+        </div>
+
+      </div>
+
     </div>
 
   </section>
@@ -917,224 +1307,4 @@
 
         </div>
 
-        <div class="info-card glass">
-
-          <i class="fa-solid fa-phone"></i>
-
-          <div>
-
-            <h4>Phone</h4>
-
-            <p>
-              +20 1553237767
-            </p>
-
-          </div>
-
-        </div>
-
-      </div>
-
-      <!-- FORM -->
-
-      <form class="glass" id="contact-form">
-
-        <div class="input-group">
-
-          <input
-          type="text"
-          id="name"
-          placeholder="Your Name"
-          required>
-
-        </div>
-
-        <div class="input-group">
-
-          <input
-          type="email"
-          id="email"
-          placeholder="Your Email"
-          required>
-
-        </div>
-
-        <div class="input-group">
-
-          <textarea
-          id="message"
-          placeholder="Message"
-          required></textarea>
-
-        </div>
-
-        <button class="btn primary" type="submit">
-
-          Send Message
-
-        </button>
-
-      </form>
-
-    </div>
-
-  </section>
-
-  <!-- FOOTER -->
-
-  <footer>
-
-    <div class="footer-content">
-
-      <h2 class="logo">Eng.AdhamSayed</h2>
-
-      <div class="socials">
-
-        <a href="https://www.linkedin.com/in/adham-sayed-24a3a5368/">
-          <i class="fa-brands fa-linkedin"></i>
-        </a>
-
-        <a href="https://www.instagram.com/eng.adhamsayed">
-          <i class="fa-brands fa-instagram"></i>
-        </a>
-
-        <a href="https://wa.me/201553237767">
-          <i class="fa-brands fa-whatsapp"></i>
-        </a>
-
-      </div>
-
-      <p>
-        © 2026 Eng.AdhamSayed — All Rights Reserved.
-      </p>
-
-    </div>
-
-  </footer>
-
-  <!-- JAVASCRIPT -->
-
-  <script>
-
-    // EMAIL JS
-
-    emailjs.init("YOUR_PUBLIC_KEY");
-
-    const contactForm = document.getElementById("contact-form");
-
-    contactForm.addEventListener("submit", function(e){
-
-      e.preventDefault();
-
-      emailjs.send(
-        "YOUR_SERVICE_ID",
-        "YOUR_TEMPLATE_ID",
-      {
-
-        from_name:
-        document.getElementById("name").value,
-
-        from_email:
-        document.getElementById("email").value,
-
-        message:
-        document.getElementById("message").value,
-
-      })
-
-      .then(() => {
-
-        alert("Message Sent Successfully ✅");
-
-        contactForm.reset();
-
-      })
-
-      .catch(() => {
-
-        alert("Failed To Send Message ❌");
-
-      });
-
-    });
-
-    // NAVBAR SCROLL
-
-    const navbar =
-    document.getElementById("navbar");
-
-    window.addEventListener("scroll",()=>{
-
-      if(window.scrollY > 50){
-
-        navbar.classList.add("scrolled");
-
-      }else{
-
-        navbar.classList.remove("scrolled");
-
-      }
-
-    });
-
-    // MOBILE MENU
-
-    const menuBtn =
-    document.getElementById("menuBtn");
-
-    const navLinks =
-    document.getElementById("navLinks");
-
-    menuBtn.onclick = () => {
-
-      navLinks.classList.toggle("active");
-
-    };
-
-    // ACTIVE NAV LINK
-
-    const sections =
-    document.querySelectorAll("section");
-
-    const navItems =
-    document.querySelectorAll(".nav-links a");
-
-    window.addEventListener("scroll", () => {
-
-      let current = "";
-
-      sections.forEach(section => {
-
-        const sectionTop =
-        section.offsetTop - 150;
-
-        if(scrollY >= sectionTop){
-
-          current =
-          section.getAttribute("id");
-
-        }
-
-      });
-
-      navItems.forEach(link => {
-
-        link.classList.remove("active");
-
-        if(
-          link.getAttribute("href")
-          === `#${current}`
-        ){
-
-          link.classList.add("active");
-
-        }
-
-      });
-
-    });
-
-  </script>
-
-</body>
-</html>
+        <div class="info
